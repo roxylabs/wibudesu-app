@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="assets/svg/omnime_logo.svg" alt="Logo Omnime" width="60" />
-  <h1>Omnime</h1>
+  <img src="assets/svg/wibudesu_logo.svg" alt="Logo WibuDesu" width="60" />
+  <h1>WibuDesu</h1>
   <p>
     Klien Android berbasis Flutter untuk menonton anime, donghua, dan film melalui API Omnify Anime dengan autentikasi Google Firebase.
   </p>
@@ -22,7 +22,7 @@
 
 ---
 
-Omnime adalah sisi klien (tampilan Android) yang mengambil katalog, pencarian, jadwal tayang, dan tautan stream langsung dari backend Omnify Anime API. Repository ini hanya berisi kode Flutter, shader GLSL, kode native Android (Kotlin), serta aturan keamanan Firestore (`firestore.rules`), dan tidak menyimpan maupun mendistribusikan berkas video apa pun.
+WibuDesu adalah sisi klien (tampilan Android) yang mengambil katalog, pencarian, jadwal tayang, dan tautan stream langsung dari backend Omnify Anime API. Repository ini hanya berisi kode Flutter, shader GLSL, kode native Android (Kotlin), serta aturan keamanan Firestore (`firestore.rules`), dan tidak menyimpan maupun mendistribusikan berkas video apa pun.
 
 ## Tampilan
 
@@ -30,11 +30,11 @@ Omnime adalah sisi klien (tampilan Android) yang mengambil katalog, pencarian, j
 
 | Masuk | Beranda | Katalog Movie | Detail Anime |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/00-login.png" alt="Halaman masuk Google Omnime" width="165" /> | <img src="docs/screenshots/01-home.png" alt="Beranda Omnime" width="165" /> | <img src="docs/screenshots/02-movies.png" alt="Katalog Movie Omnime" width="165" /> | <img src="docs/screenshots/03-detail.png" alt="Detail Anime Omnime" width="165" /> |
+| <img src="docs/screenshots/00-login.png" alt="Halaman masuk Google WibuDesu" width="165" /> | <img src="docs/screenshots/01-home.png" alt="Beranda WibuDesu" width="165" /> | <img src="docs/screenshots/02-movies.png" alt="Katalog Movie WibuDesu" width="165" /> | <img src="docs/screenshots/03-detail.png" alt="Detail Anime WibuDesu" width="165" /> |
 
 | Pemutar Video | Jadwal Tayang | Profil Pengguna |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/04-player.png" alt="Pemutar Video Omnime" width="180" /> | <img src="docs/screenshots/05-jadwal.png" alt="Jadwal Tayang Omnime" width="180" /> | <img src="docs/screenshots/06-profile.png" alt="Profil Pengguna Omnime" width="180" /> |
+| <img src="docs/screenshots/04-player.png" alt="Pemutar Video WibuDesu" width="180" /> | <img src="docs/screenshots/05-jadwal.png" alt="Jadwal Tayang WibuDesu" width="180" /> | <img src="docs/screenshots/06-profile.png" alt="Profil Pengguna WibuDesu" width="180" /> |
 
 </div>
 
@@ -92,8 +92,8 @@ Setiap permintaan dari aplikasi ke backend mengirim dua header: `X-App-Id` sebag
 ### 1. Clone repository dan periksa environment
 
 ```bash
-git clone https://github.com/omnifyproject/omnime-app.git
-cd omnime-app
+git clone https://github.com/omnifyproject/wibudesu-app.git
+cd wibudesu-app
 flutter doctor -v
 flutter pub get
 ```
@@ -165,13 +165,13 @@ Jika hanya ingin memakai nilai default dari `lib/core/config/app_config.dart`, c
 1. Buat keystore rilis (cukup sekali saja):
 
 ```bash
-keytool -genkey -v -keystore android/app/omnime-release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias omnime
+keytool -genkey -v -keystore android/app/wibudesu-release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias wibudesu
 ```
 
 2. Ambil SHA-1 & SHA-256 keystore rilis lalu daftarkan ke **Firebase Console -> Project Settings -> Add fingerprint**, kemudian unduh ulang `android/app/google-services.json`:
 
 ```bash
-keytool -list -v -keystore android/app/omnime-release.jks -alias omnime
+keytool -list -v -keystore android/app/wibudesu-release.jks -alias wibudesu
 ```
 
 3. Buat file `android/key.properties` (`android/app/build.gradle.kts` otomatis membacanya):
@@ -179,8 +179,8 @@ keytool -list -v -keystore android/app/omnime-release.jks -alias omnime
 ```properties
 storePassword=PASSWORD_KEYSTORE_KAMU
 keyPassword=PASSWORD_KEYSTORE_KAMU
-keyAlias=omnime
-storeFile=omnime-release.jks
+keyAlias=wibudesu
+storeFile=wibudesu-release.jks
 ```
 
 4. Build **1 APK universal rilis** dengan obfuscation (atau AAB untuk Play Store):
@@ -205,7 +205,7 @@ flutter build appbundle --release --obfuscate --split-debug-info=build/app/outpu
 Jika kamu memakai AI coding agent (Claude Code, Cursor, Antigravity, Codex, Gemini CLI, atau sejenisnya), tempel prompt di bawah ini untuk memandu agent dari setup awal sampai APK siap install atau deploy:
 
 ```text
-Tolong bantu saya menyiapkan, membangun, hingga men-deploy aplikasi Flutter Android dari repo https://github.com/omnifyproject/omnime-app.git di komputer ini. Kerjakan langkah demi langkah, jelaskan perintah yang dijalankan, dan berhenti untuk bertanya ke saya hanya pada langkah yang memerlukan akun pribadi atau dashboard Console.
+Tolong bantu saya menyiapkan, membangun, hingga men-deploy aplikasi Flutter Android dari repo https://github.com/omnifyproject/wibudesu-app.git di komputer ini. Kerjakan langkah demi langkah, jelaskan perintah yang dijalankan, dan berhenti untuk bertanya ke saya hanya pada langkah yang memerlukan akun pribadi atau dashboard Console.
 
 Ikuti urutan ini:
 
@@ -301,4 +301,4 @@ Rincian lengkap dan tata cara pelaporan kerentanan ada di [SECURITY.md](SECURITY
 
 ## Lisensi dan penyangkalan
 
-Proyek ini dirilis di bawah [MIT License](LICENSE). Omnime tidak berafiliasi dengan penyedia konten mana pun dan tidak menyimpan, menghosting, maupun mendistribusikan file media video apa pun; seluruh hak atas konten tetap menjadi milik pemegangnya masing-masing.
+Proyek ini dirilis di bawah [MIT License](LICENSE). WibuDesu tidak berafiliasi dengan penyedia konten mana pun dan tidak menyimpan, menghosting, maupun mendistribusikan file media video apa pun; seluruh hak atas konten tetap menjadi milik pemegangnya masing-masing.
