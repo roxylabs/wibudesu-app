@@ -16,7 +16,7 @@ val hasReleaseKeystore = keystorePropertiesFile.exists().also { exists ->
 }
 
 android {
-    namespace = "com.omnifylabs.anime.app"
+    namespace = "com.roxylabs.wibudesu"
     compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
@@ -26,7 +26,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.omnifylabs.anime.app"
+        applicationId = "com.roxylabs.wibudesu"
         minSdk = maxOf(flutter.minSdkVersion, 24)
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
