@@ -128,7 +128,7 @@ class _OnboardingLoginScreenState extends ConsumerState<OnboardingLoginScreen> {
                   ),
                   const SizedBox(height: 18),
                   Text(
-                    'Masuk ke Omnime',
+                    'Masuk ke WibuDesu',
                     textAlign: TextAlign.center,
                     style: Theme.of(context).textTheme.headlineLarge?.copyWith(
                           fontSize: 28,
