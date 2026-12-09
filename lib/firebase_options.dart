@@ -3,7 +3,7 @@ import 'package:flutter/foundation.dart'
     show TargetPlatform, defaultTargetPlatform, kIsWeb;
 
 /// Firebase options generated from `android/app/google-services.json` for the
-/// Omnime project.
+/// WibuDesu project.
 ///
 /// These values are public by design. A Firebase client API key identifies the
 /// project, it does not grant admin access. If you fork this app, run
