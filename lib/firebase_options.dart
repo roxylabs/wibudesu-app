@@ -34,6 +34,6 @@ abstract final class DefaultFirebaseOptions {
     appId: '1:144199652550:android:47a515462d75055902b3c7',
     messagingSenderId: '144199652550',
     projectId: 'wibudesu-64630',
-    storageBucket: 'omnime-7a477.firebasestorage.app',
+    storageBucket: 'wibudesu-64630.firebasestorage.app',
   );
 }
