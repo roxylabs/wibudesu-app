@@ -92,7 +92,7 @@ Setiap permintaan dari aplikasi ke backend mengirim dua header: `X-App-Id` sebag
 ### 1. Clone repository dan periksa environment
 
 ```bash
-git clone https://github.com/omnifyproject/wibudesu-app.git
+git clone https://github.com/roxylabs/wibudesu-app.git
 cd wibudesu-app
 flutter doctor -v
 flutter pub get
