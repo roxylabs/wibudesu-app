@@ -28,6 +28,10 @@ jobs:
       - name: Resolve Flutter dependencies
         run: flutter pub get
 
-      - name: Print Android signing fingerprints
+      - name: Install Gradle and print Android signing fingerprints
         working-directory: android
-        run: ./gradlew :app:signingReport
+        run: |
+          echo "flutter.sdk=$FLUTTER_ROOT" > local.properties
+          curl -L --fail --silent --show-error https://services.gradle.org/distributions/gradle-9.1.0-bin.zip -o /tmp/gradle.zip
+          unzip -q /tmp/gradle.zip -d /tmp
+          /tmp/gradle-9.1.0/bin/gradle :app:signingReport --no-daemon
