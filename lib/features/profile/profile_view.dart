@@ -401,7 +401,7 @@ class _ProfileViewState extends ConsumerState<ProfileView> {
         ? user!.displayName!.trim()
         : (stats?.displayName.isNotEmpty == true
             ? stats!.displayName
-            : 'Pengguna Omnime');
+            : 'Pengguna WibuDesu');
     final email = (user?.email?.trim().isNotEmpty == true)
         ? user!.email!.trim()
         : (stats?.email.isNotEmpty == true
