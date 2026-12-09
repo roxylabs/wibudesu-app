@@ -269,7 +269,7 @@ class OmnimeApp extends ConsumerWidget {
     final router = ref.watch(goRouterProvider);
 
     return MaterialApp.router(
-      title: 'Omnime',
+      title: 'WibuDesu',
       debugShowCheckedModeBanner: false,
       theme: OmnimeTheme.dark(),
       routerConfig: router,
