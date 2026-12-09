@@ -1,4 +1,4 @@
-package com.omnifylabs.anime.app
+package com.roxylabs.wibudesu
 
 import android.Manifest
 import android.app.AppOpsManager
@@ -49,9 +49,9 @@ import kotlin.math.roundToInt
 
 class MainActivity : FlutterActivity() {
     companion object {
-        private const val CHANNEL_NAME = "com.omnifylabs.anime.app/notifications"
-        private const val DEVICE_CHANNEL_NAME = "com.omnifylabs.anime.app/device_controls"
-        private const val SECURITY_CHANNEL_NAME = "com.omnifylabs.anime.app/network_security"
+        private const val CHANNEL_NAME = "com.roxylabs.wibudesu/notifications"
+        private const val DEVICE_CHANNEL_NAME = "com.roxylabs.wibudesu/device_controls"
+        private const val SECURITY_CHANNEL_NAME = "com.roxylabs.wibudesu/network_security"
 
         private const val NOTIF_CHANNEL_ID = "omnime_episode_releases"
         private const val NOTIF_CHANNEL_NAME = "Rilis Episode & Jadwal Omnime"
@@ -70,13 +70,13 @@ class MainActivity : FlutterActivity() {
         private const val PIP_NOTIF_ID = 3099
 
         private const val ACTION_DOWNLOAD_TOGGLE_PAUSE =
-            "com.omnifylabs.anime.app.ACTION_DOWNLOAD_TOGGLE_PAUSE"
+            "com.roxylabs.wibudesu.ACTION_DOWNLOAD_TOGGLE_PAUSE"
         private const val ACTION_DOWNLOAD_CANCEL =
-            "com.omnifylabs.anime.app.ACTION_DOWNLOAD_CANCEL"
+            "com.roxylabs.wibudesu.ACTION_DOWNLOAD_CANCEL"
         private const val ACTION_PIP_TOGGLE_PLAY =
-            "com.omnifylabs.anime.app.ACTION_PIP_TOGGLE_PLAY"
+            "com.roxylabs.wibudesu.ACTION_PIP_TOGGLE_PLAY"
         private const val ACTION_PIP_CLOSE =
-            "com.omnifylabs.anime.app.ACTION_PIP_CLOSE"
+            "com.roxylabs.wibudesu.ACTION_PIP_CLOSE"
         private const val EXTRA_DOWNLOAD_ID = "download_id"
         private const val EXTRA_ROUTE = "omnime_route"
         private const val EXTRA_PIP_ACTION = "omnime_pip_action"
