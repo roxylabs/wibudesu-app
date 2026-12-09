@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="wibu" x1="80" y1="80" x2="430" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#080A10"/>
+  <path d="M82 142h75l48 166 51-116 51 116 48-166h75L347 390h-66l-25-59-25 59h-66L82 142Z" fill="url(#wibu)"/>
+  <circle cx="400" cy="104" r="22" fill="#A5F3FC"/>
+</svg>
