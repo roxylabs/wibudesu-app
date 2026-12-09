@@ -112,7 +112,7 @@ Pastikan bagian **Flutter**, **Android toolchain**, dan **Android Studio** di `f
 > Repo ini menyertakan konfigurasi default `omnime-7a477` hanya sebagai referensi. Jika kamu melakukan fork atau ingin merilis build sendiri, wajib gunakan project Firebase milikmu sendiri.
 
 1. Buka [Firebase Console](https://console.firebase.google.com) dan buat project baru.
-2. Tambahkan app Android dengan package name `com.omnifylabs.anime.app` (jika kamu mengubahnya, sesuaikan juga `namespace` dan `applicationId` di `android/app/build.gradle.kts`, serta struktur paket di `android/app/src/main/kotlin/`).
+2. Tambahkan app Android dengan package name `com.roxylabs.wibudesu` (jika kamu mengubahnya, sesuaikan juga `namespace` dan `applicationId` di `android/app/build.gradle.kts`, serta struktur paket di `android/app/src/main/kotlin/`).
 3. Unduh `google-services.json` lalu simpan ke `android/app/google-services.json`.
 4. Buka **Authentication** -> **Sign-in method**, lalu aktifkan hanya provider **Google**. Salin **Web client ID** (akan dipakai sebagai `GOOGLE_SERVER_CLIENT_ID`).
 5. Buka **Cloud Firestore** dan buat database dalam **Production mode**, lalu deploy aturan dari repo:
@@ -196,7 +196,7 @@ adb install -r build/app/outputs/flutter-apk/app-release.apk
 flutter build appbundle --release --obfuscate --split-debug-info=build/app/outputs/symbols
 ```
 
-5. **Pengamanan sebelum sebar ke publik**: di Google Cloud Console -> Credentials -> Android API Key, batasi key ke **Android apps** (`com.omnifylabs.anime.app` + SHA-1 keystore rilis). Setelah fase development selesai, hapus SHA-1 debug dari Firebase/OAuth Client produksi.
+5. **Pengamanan sebelum sebar ke publik**: di Google Cloud Console -> Credentials -> Android API Key, batasi key ke **Android apps** (`com.roxylabs.wibudesu` + SHA-1 keystore rilis). Setelah fase development selesai, hapus SHA-1 debug dari Firebase/OAuth Client produksi.
 
 ---
 
@@ -216,7 +216,7 @@ Ikuti urutan ini:
 
 2. Konfigurasi Firebase & Google Sign-In (project saya sendiri):
    - Pandu saya membuat project Firebase baru, mengaktifkan Cloud Firestore (Production mode), dan mengaktifkan Authentication dengan hanya provider Google yang aktif.
-   - Cek apakah saya sudah menaruh `android/app/google-services.json`. Jika belum, minta saya mengunduhnya untuk package `com.omnifylabs.anime.app` (atau sesuaikan `android/app/build.gradle.kts` bila saya pakai package lain).
+   - Cek apakah saya sudah menaruh `android/app/google-services.json`. Jika belum, minta saya mengunduhnya untuk package `com.roxylabs.wibudesu` (atau sesuaikan `android/app/build.gradle.kts` bila saya pakai package lain).
    - Jalankan `flutterfire configure` untuk memperbarui `lib/firebase_options.dart`, lalu bantu saya deploy `firestore.rules` dengan `firebase deploy --only firestore:rules`.
    - Minta saya menyalin Web client ID (`GOOGLE_SERVER_CLIENT_ID`) dari Firebase Authentication -> Google provider.
 
