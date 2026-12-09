@@ -8,7 +8,7 @@
         android:maxSdkVersion="28" />
 
     <application
-        android:label="Omnime"
+        android:label="WibuDesu"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="false"
