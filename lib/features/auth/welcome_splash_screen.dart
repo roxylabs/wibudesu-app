@@ -99,7 +99,7 @@ class _WelcomeSplashScreenState extends State<WelcomeSplashScreen>
                         child: Column(
                           children: [
                             Text(
-                              'Welcome to Omnime',
+                              'Welcome to WibuDesu',
                               textAlign: TextAlign.center,
                               style: Theme.of(context)
                                   .textTheme
