@@ -11,7 +11,7 @@ import 'package:flutter/foundation.dart'
 /// service account key or any real secret in this file.
 abstract final class DefaultFirebaseOptions {
   static const String webClientId =
-      '144199652550-d846e3qs0jrtchhb5aal166u080s4b1v.apps.googleusercontent.com';
+      '644544810591-kdlitd02p0mrp4eoiv6vsn4njgjlp4o7.apps.googleusercontent.com';
 
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
@@ -30,10 +30,10 @@ abstract final class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBBSzp96KpF5OKyvU_kTD8eUObZHSIOZp0',
-    appId: '1:144199652550:android:47a515462d75055902b3c7',
-    messagingSenderId: '144199652550',
-    projectId: 'wibudesu-64630',
-    storageBucket: 'wibudesu-64630.firebasestorage.app',
+    apiKey: 'AIzaSyCc-1l-dRtLQfqySawQjZ0PTqmvtD7Sbiw',
+    appId: '1:644544810591:android:23910d56d4100639be95ea',
+    messagingSenderId: '644544810591',
+    projectId: 'omnime-7a477',
+    storageBucket: 'omnime-7a477.firebasestorage.app',
   );
 }
