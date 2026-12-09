@@ -1,4 +1,4 @@
-package com.omnifylabs.anime.app
+package com.roxylabs.wibudesu
 
 import android.content.Context
 import android.net.ConnectivityManager
