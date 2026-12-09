@@ -28,7 +28,7 @@ Future<bool> showTermsAndPrivacySheet(
             const SizedBox(height: 12),
             OmnimeGlassSheetHeader(
               title: 'Ketentuan & Privasi',
-              subtitle: 'Ringkasan penggunaan akun & data di Omnime',
+              subtitle: 'Ringkasan penggunaan akun & data di WibuDesu',
               onClose: () {
                 Navigator.of(sheetContext).pop();
                 onDeferred?.call();
@@ -50,13 +50,13 @@ Future<bool> showTermsAndPrivacySheet(
                   _ToSPoint(
                     title: '1. Data akun & sinkronisasi',
                     body:
-                        'Omnime menyimpan bookmark, riwayat tontonan, dan preferensi lewat akun Google agar tersinkronisasi antar perangkat, serta cache ringan di perangkat ini.',
+                        'WibuDesu menyimpan bookmark, riwayat tontonan, dan preferensi lewat akun Google agar tersinkronisasi antar perangkat, serta cache ringan di perangkat ini.',
                   ),
                   _ToSDivider(),
                   _ToSPoint(
                     title: '2. Sumber video & hak cipta',
                     body:
-                        'Metadata dan tautan streaming berasal dari penyedia pihak ketiga. Omnime tidak menghosting berkas video di server sendiri dan menindaklanjuti klaim hak cipta resmi.',
+                        'Metadata dan tautan streaming berasal dari penyedia pihak ketiga. WibuDesu tidak menghosting berkas video di server sendiri dan menindaklanjuti klaim hak cipta resmi.',
                   ),
                   _ToSDivider(),
                   _ToSPoint(
