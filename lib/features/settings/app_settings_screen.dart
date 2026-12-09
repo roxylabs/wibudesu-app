@@ -535,7 +535,7 @@ class _AppSettingsScreenState extends ConsumerState<AppSettingsScreen> {
                       ),
                       SizedBox(height: 4),
                       Text(
-                        'Omnime menggunakan autentikasi Akun Google untuk menyinkronkan Daftar Tersimpan, progres tontonan, dan riwayat episode kamu secara aman.',
+                        'WibuDesu menggunakan autentikasi Akun Google untuk menyinkronkan Daftar Tersimpan, progres tontonan, dan riwayat episode kamu secara aman.',
                         style: TextStyle(
                           color: OmnimeColors.textMuted,
                           fontSize: 12,
@@ -739,8 +739,8 @@ class _AppSettingsScreenState extends ConsumerState<AppSettingsScreen> {
 
                     const SizedBox(height: 20),
 
-                    // Section 4: TENTANG OMNIME
-                    const _SettingsSectionLabel('TENTANG OMNIME'),
+                    // Section 4: TENTANG WIBUDESU
+                    const _SettingsSectionLabel('TENTANG WIBUDESU'),
                     const SizedBox(height: 8),
                     _SettingsGroupCard(
                       children: [
