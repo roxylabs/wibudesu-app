@@ -30,6 +30,17 @@ jobs:
       - name: Resolve Flutter dependencies
         run: flutter pub get
 
+      - name: Create Android debug keystore
+        run: |
+          mkdir -p "$HOME/.config/.android"
+          keytool -genkeypair -v \
+            -keystore "$HOME/.config/.android/debug.keystore" \
+            -storepass android \
+            -alias AndroidDebugKey \
+            -keypass android \
+            -dname "CN=Android Debug,O=Android,C=US" \
+            -keyalg RSA -keysize 2048 -validity 10000
+
       - name: Install Gradle and print Android signing fingerprints
         working-directory: android
         run: |
