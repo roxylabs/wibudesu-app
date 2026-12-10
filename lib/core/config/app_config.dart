@@ -7,7 +7,7 @@ abstract final class AppConfig {
 
   static const String omnifyAppId = String.fromEnvironment(
     'OMNIFY_APP_ID',
-    defaultValue: 'app_c81517baa1f9',
+    defaultValue: 'app_d835a1b90130',
   );
 
   /// Optional Web Client ID from Firebase Console (Google Sign-In provider)
