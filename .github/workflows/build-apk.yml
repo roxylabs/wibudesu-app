@@ -39,13 +39,13 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
-      - name: Build debug APK
-        run: flutter build apk --debug
+      - name: Build release APKs (split by ABI)
+        run: flutter build apk --release --split-per-abi
 
-      - name: Upload APK
+      - name: Upload release APKs
         uses: actions/upload-artifact@v4
         with:
-          name: WibuDesu-debug-APK
-          path: build/app/outputs/flutter-apk/app-debug.apk
+          name: WibuDesu-release-APKs
+          path: build/app/outputs/flutter-apk/app-*-release.apk
           if-no-files-found: error
           retention-days: 14
